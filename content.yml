@@ -7,8 +7,8 @@
 #       start of each line exactly as it is.
 #    3. Click "Commit changes". The site updates in about a minute.
 #
-#  If you make a mistake, the old version stays online and GitHub
-#  emails you. See HOW-TO-EDIT.md for adding a story or picture.
+#  If the page shows "content could not load", a quote mark is
+#  missing. See HOW-TO-EDIT.md for adding a story or picture.
 # ============================================================
 
 colour: "#6e2232"
@@ -27,7 +27,7 @@ published_in:
 video:
   youtube_id: "C7Mp41nmLow"
   link: "https://www.swlondoner.co.uk/entertainment/30072025-watch-shut-out-of-wembley-oasis-fans-listen-to-the-concert-from-outside"
-  image: "img/oasis-wembley.jpg"
+  image: "oasis-wembley.jpg"
   title_en: "Shut out of Wembley, Oasis fans listen to the concert from outside"
   title_pt: "Sem ingresso, fãs do Oasis ouvem o show do lado de fora de Wembley"
   note_en: "Reporting, filming and editing. SW Londoner, July 2025."
@@ -46,7 +46,7 @@ stories:
     date_en: "2026"
     date_pt: "2026"
     link: "https://swlondoner.shorthandstories.com/latin-americans-to-be-recognised-in-the-uk/index.html"
-    image: "img/latin-americans-uk.jpg"
+    image: "latin-americans-uk.jpg"
     original_language: "en"
     beats:
       - "politics"
@@ -59,7 +59,7 @@ stories:
     date_en: "March 2026"
     date_pt: "março 2026"
     link: "https://www.selondoner.co.uk/news/19032026-sexual-misconduct-among-top-allegations-in-met-police-dismissals-but-is-still-likely-underreported"
-    image: "img/met-police-foi.jpg"
+    image: "met-police-foi.jpg"
     original_language: "en"
     beats:
       - "data"
@@ -72,7 +72,7 @@ stories:
     date_en: "May 2024"
     date_pt: "maio 2024"
     link: "https://apublica.org/2024/05/chuvas-no-maranhao-governo-nega-mas-ainda-ha-familias-desabrigadas/"
-    image: "img/floods-brazil.jpg"
+    image: "floods-brazil.jpg"
     original_language: "pt"
     beats:
       - "environment"
@@ -85,7 +85,7 @@ stories:
     date_en: "February 2022"
     date_pt: "fevereiro 2022"
     link: "https://www.cptnacional.org.br/publicacoes/noticias/conflitos-no-campo/5930-apos-quase-um-ano-crianca-pulverizada-por-agrotoxico-no-ma-segue-sentindo-sintomas"
-    image: "img/pesticide-boy.jpg"
+    image: "pesticide-boy.jpg"
     original_language: "pt"
     beats:
       - "environment"
@@ -98,7 +98,7 @@ stories:
     date_en: "July 2021"
     date_pt: "julho 2021"
     link: "https://ponte.org/mulher-esquece-cartao-termina-agredida-ameacada-presa/"
-    image: "img/supermarket-ponte.jpg"
+    image: "supermarket-ponte.jpg"
     original_language: "pt"
     beats:
       - "rights"
@@ -110,7 +110,7 @@ stories:
     date_en: "December 2019"
     date_pt: "dezembro 2019"
     link: "https://agenciatambor.net.br/geral/35-indigenas-foram-assassinados-nos-ultimos-10-anos-no-ma/"
-    image: "img/indigenous-killings.jpg"
+    image: "indigenous-killings.jpg"
     original_language: "pt"
     beats:
       - "indigenous"
@@ -124,7 +124,7 @@ stories:
     date_en: "December 2019"
     date_pt: "dezembro 2019"
     link: "https://agenciatambor.net.br/geral/varios-caciques-estao-marcados-de-morte-diz-indigena-guajajara/"
-    image: "img/chiefs-threats.jpg"
+    image: "chiefs-threats.jpg"
     original_language: "pt"
     beats:
       - "indigenous"
@@ -137,7 +137,7 @@ stories:
     date_en: "October 2019"
     date_pt: "outubro 2019"
     link: "https://agenciatambor.net.br/geral/silvia-federici-o-capitalismo-olha-para-a-mulher-como-uma-fabrica-de-trabalhadores/"
-    image: "img/silvia-federici.jpg"
+    image: "silvia-federici.jpg"
     original_language: "pt"
     beats:
       - "politics"
@@ -149,7 +149,7 @@ stories:
     date_en: "May 2019"
     date_pt: "maio 2019"
     link: "https://oimparcial.com.br/noticias/2019/05/indigenas-que-tiveram-maos-decepadas-em-conflito-no-maranhao-voltam-a-receber-ameacas/"
-    image: "img/akroa-gamella.jpg"
+    image: "akroa-gamella.jpg"
     original_language: "pt"
     beats:
       - "indigenous"
@@ -162,7 +162,7 @@ stories:
     date_en: "May 2019"
     date_pt: "maio 2019"
     link: "https://oimparcial.com.br/noticias/2019/05/oito-anos-depois-relatorio-mostra-que-nada-foi-feito-com-comunidade-afetada-por-poluicao-de-siderurgica-no-ma/"
-    image: "img/piquia-steel.jpg"
+    image: "piquia-steel.jpg"
     original_language: "pt"
     beats:
       - "environment"

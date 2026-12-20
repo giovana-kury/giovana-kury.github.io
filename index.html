@@ -1,5 +1,3 @@
----
----
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -202,15 +200,18 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
   <div class="cvdoc" id="cvDoc"></div>
 </dialog>
 
+<script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
 <script>
-const DATA = {{ site.data.content | jsonify }};
-{
-const D = DATA;
+fetch("content.yml", { cache: "no-cache" }).then(r => r.text()).then(txt => start(jsyaml.load(txt))).catch(err => {
+  document.querySelector("main").insertAdjacentHTML("afterbegin", "<p style=\"padding:2rem 0;color:#6e2232\">The site content could not load. If you just edited content.yml, check for a missing quote mark.</p>");
+  console.error(err);
+});
+function start(D) {
 const BEATS = ["politics","rights","environment","indigenous","data"];
 let lang = "en", beat = "all";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
-const safe = u => /^(https?:|mailto:|img\/|#)/.test(u || "") ? u : "#";
+const safe = u => /^(https?:|mailto:|#)/.test(u || "") || /^[\w.\/-]+\.(jpe?g|png|webp|pdf)$/i.test(u || "") ? u : "#";
 document.documentElement.style.setProperty("--accent", D.colour || "#6e2232");
 document.querySelectorAll(".mail").forEach(a => { a.href = "mailto:" + D.email; a.textContent = D.email; });
 document.querySelectorAll(".li").forEach(a => a.href = safe(D.linkedin));

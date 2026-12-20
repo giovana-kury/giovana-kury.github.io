@@ -15,7 +15,7 @@ Inside quotes, if you need a quote mark, write it as `\"`.
 ## Add a story
 1. In `content.yml`, find `stories:`.
 2. Copy one whole block, from `- title_en:` down to its `beats:` list.
-3. Paste it at the top of the list (newest first) and change the details.
+3. Paste it where you want it in the list and change the details. The first story in the list is shown big at the top of the page; keep the rest newest first.
 4. `original_language` is `"pt"` for Brazilian stories or `"en"` for English ones.
 5. `beats` can be: `politics`, `rights`, `environment`, `indigenous`, `data`.
 

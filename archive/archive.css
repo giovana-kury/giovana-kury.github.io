@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#ededeb);--muted:light-dark(#666,#a3a3a0);--line:light-dark(#e4e4e1,#2a2a2a);--accent:#6e2232;--acc-ink:light-dark(#6e2232,#d98c9c);--serif:"Instrument Serif",Georgia,serif;--sans:"Archivo",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--acc-ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 max(1.25rem,4vw)}
+.bar{background:var(--accent);color:#fff}
+.bar .wrap{max-width:68rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px}
+.bar a{text-decoration:none;color:#fff}.bar :focus-visible{outline-color:#fff}
+.name{font:400 1.75rem/1 var(--serif)}
+.back{font-size:.88rem;opacity:.9}.back:hover{text-decoration:underline}
+main{padding:2.6rem 0 3rem}
+h1{font:400 clamp(2rem,5vw,2.9rem)/1.1 var(--serif);margin:.4rem 0 .8rem;text-wrap:balance}
+h2{font:400 1.5rem/1.25 var(--serif);margin:2rem 0 .6rem}
+.src{font-size:.85rem;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:1rem;margin:0 0 1.4rem}
+.src b{color:var(--acc-ink);font-weight:600}
+.by{font-size:.9rem;color:var(--muted);margin:0 0 1.6rem}
+article p{margin:0 0 1.05rem}
+.li{padding-left:1rem;border-left:2px solid var(--line)}
+blockquote{margin:1.4rem 0;padding-left:1rem;border-left:2px solid var(--acc-ink);font:italic 400 1.2rem/1.45 var(--serif)}
+.lede{color:var(--muted);max-width:40rem}
+.arc{list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid var(--line)}
+.arc a{display:grid;grid-template-columns:10.5rem 1fr;gap:.25rem 1.2rem;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.arc a:hover .t{text-decoration:underline;text-decoration-color:var(--acc-ink)}
+.d{font-size:.82rem;color:var(--muted);padding-top:.25rem}
+.t{font:400 1.3rem/1.25 var(--serif)}
+@media (max-width:560px){.arc a{grid-template-columns:1fr}}
+.foot{padding:1.5rem max(1.25rem,4vw) 2.5rem;font-size:.85rem;color:var(--muted)}

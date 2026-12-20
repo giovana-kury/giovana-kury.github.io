@@ -32,3 +32,7 @@ In the `video:` section, change `youtube_id` (the part after `v=` in a YouTube l
 
 ## Change the colour
 Change `colour: "#6e2232"` at the top to any colour code.
+
+## Maranhão Independente archive
+
+The `archive` folder holds 21 stories recovered from the Internet Archive after maranhaoindependente.com.br went offline. Each page links to its archived original. To remove a story, delete its file and its line in `archive/index.html`.

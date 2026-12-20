@@ -26,3 +26,14 @@ blockquote{margin:1.4rem 0;padding-left:1rem;border-left:2px solid var(--acc-ink
 .t{font:400 1.3rem/1.25 var(--serif)}
 @media (max-width:560px){.arc a{grid-template-columns:1fr}}
 .foot{padding:1.5rem max(1.25rem,4vw) 2.5rem;font-size:.85rem;color:var(--muted)}
+.bar .right{display:flex;align-items:center;gap:1.1rem}
+.lang{display:flex;gap:.3rem}
+.lang button{display:inline-flex;align-items:center;gap:.35rem;font:600 .78rem/1 var(--sans);color:#fff;background:none;border:1px solid transparent;border-radius:999px;padding:.4rem .6rem;cursor:pointer;opacity:.75}
+.lang button[aria-pressed=true]{border-color:rgba(255,255,255,.55);opacity:1}
+.lang .flag{width:18px;height:12px;border-radius:2px}
+html[data-lang=en] [data-l=pt]:not(button),html[data-lang=pt] [data-l=en]:not(button){display:none!important}
+.en-sum{margin:0 0 2rem;padding:1rem 1.1rem;background:light-dark(#f6f1f2,#1d1719);border-left:3px solid var(--acc-ink)}
+.en-sum .sum{font-size:1.05rem;margin:0 0 .5rem}
+.en-sum .note{font-size:.85rem;color:var(--muted);margin:0}
+.arc .d,.arc .t{display:block}
+@media (max-width:520px){.back{display:none}}

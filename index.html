@@ -12,6 +12,7 @@
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://giovana-kury.github.io/">
 <meta name="theme-color" content="#6e2232">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Giovana Kury", "jobTitle": "Journalist", "url": "https://giovana-kury.github.io/", "email": "mailto:giovanakury@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}, "sameAs": ["https://www.linkedin.com/in/giovanakury/", "https://x.com/giovanakury", "https://apublica.org/autor/giovana-kury/"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Birkbeck, University of London"}, {"@type": "CollegeOrUniversity", "name": "Universidade Federal do Maranhão"}], "knowsLanguage": ["en", "pt"]}</script>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236e2232'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EGK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/instrument-serif@5/400.css">
@@ -60,9 +61,21 @@ img{display:block;max-width:100%}
 .lang button[aria-pressed=true] .flag{opacity:1}
 .lang button[aria-pressed=true]{color:#fff;border-color:rgba(255,255,255,.45)}
 @media (max-width:760px){html{scroll-padding-top:100px}.nav{flex-wrap:wrap;overflow:visible;row-gap:0}.bar .wrap{flex-wrap:wrap;gap:0 .6rem;padding-top:.6rem}.nav{gap:.8rem!important;font-size:.84rem}.lang button{padding:.4rem .4rem}.nav{order:3;width:100%;gap:1rem}.nav a{padding:.7rem 0}}
-.intro{padding:3.5rem 0 1rem}
-.intro p{margin:0;max-width:38ch;font:400 clamp(1.45rem,3vw,1.9rem)/1.3 var(--serif)}
-.intro .sub{margin-top:1rem;font:400 .95rem/1.6 var(--sans);color:var(--muted);max-width:52ch}
+.intro{padding:clamp(2.6rem,6vw,4.5rem) 0 1rem}
+.hero{display:grid;gap:2.2rem}
+@media (min-width:900px){.hero{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4rem;align-items:end}}
+.strap{margin:0;max-width:20ch;font:400 clamp(2.1rem,4.6vw,3.5rem)/1.06 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.intro .sub{margin:1.2rem 0 0;font:400 1.02rem/1.6 var(--sans);color:var(--muted);max-width:50ch}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:600 .9rem/1 var(--sans);text-decoration:none;padding:.85rem 1.15rem;border-radius:4px;background:var(--accent);color:#fff;border:1px solid var(--accent)}
+.btn:hover{background:color-mix(in srgb,var(--accent) 85%,#000)}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.cta .li{font-size:.92rem}
+.facts{margin:0;padding:1.3rem 1.4rem;background:var(--band);border-top:3px solid var(--accent);border-radius:0 0 4px 4px;display:grid;gap:.9rem}
+.facts div{display:grid;gap:.1rem}
+.facts dt{font:600 .74rem/1.2 var(--sans);color:var(--acc-ink);letter-spacing:.02em}
+.facts dd{margin:0;font-size:.95rem;line-height:1.4}
 .links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:1.2rem;font-size:.95rem}
 .intro .pub{font:400 .8rem/1.5 var(--sans);max-width:none;margin-top:2.4rem;padding-top:1.1rem;border-top:1px solid var(--line);color:var(--muted)}
 .intro .pub #pubList{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin-top:.55rem}
@@ -82,12 +95,22 @@ img{display:block;max-width:100%}
 <main class="wrap" id="top">
   <noscript><p>Turn on JavaScript to see the stories, or email giovanakury@gmail.com.</p></noscript>
   <section class="intro">
-    <p data-i="strap"></p>
-    <p class="sub" data-i="avail"></p>
-    <div class="links">
-      <a class="mail" href="#"></a>
-      <a class="li" href="#">LinkedIn</a>
-      <a href="#" data-cv data-i="viewCv"></a>
+    <div class="hero">
+      <div>
+        <p class="strap" data-i="strap"></p>
+        <p class="sub" data-i="avail"></p>
+        <div class="cta">
+          <a class="btn" href="#" data-cv data-i="viewCv"></a>
+          <a class="btn ghost" href="#contact" data-i="contactBtn"></a>
+          <a class="li" href="#">LinkedIn</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt data-i="fBase"></dt><dd data-i="fBaseV"></dd></div>
+        <div><dt data-i="fExp"></dt><dd data-i="fExpV"></dd></div>
+        <div><dt data-i="fLang"></dt><dd data-i="fLangV"></dd></div>
+        <div><dt data-i="fEdu"></dt><dd data-i="fEduV"></dd></div>
+      </dl>
     </div>
     <div class="pub"><span data-i="pubIn"></span><div id="pubList"></div></div>
   </section>
@@ -136,8 +159,9 @@ img{display:block;max-width:100%}
   </section>
 
 <style>
-section.s{padding-top:3.5rem}
-h2{font:400 2rem/1.1 var(--serif);margin:0 0 .3rem;letter-spacing:-.01em;color:var(--acc-ink)}
+section.s{padding-top:clamp(3.5rem,7vw,5rem)}
+section.s>h2{padding-top:1rem;border-top:1px solid var(--line)}
+h2{font:400 clamp(2rem,3.4vw,2.5rem)/1.1 var(--serif);margin:0 0 .4rem;letter-spacing:-.01em;color:var(--acc-ink)}
 .note{margin:0 0 1.5rem;color:var(--muted);font-size:.92rem;max-width:56ch}
 .video{position:relative;max-width:52rem;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:4px}
 .video img,.video iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
@@ -158,17 +182,27 @@ h2{font:400 2rem/1.1 var(--serif);margin:0 0 .3rem;letter-spacing:-.01em;color:v
 .rows{list-style:none;margin:0;padding:0}
 .rows li{display:grid;grid-template-columns:minmax(0,1fr);gap:.1rem 1.5rem;padding:1rem 0;border-top:1px solid var(--line)}
 .rows li:last-child{border-bottom:1px solid var(--line)}
-@media (min-width:640px){.rows li{grid-template-columns:9.5rem minmax(0,1fr)}}
-.rows b{font-weight:600;color:var(--acc-ink)}
-.rows span{color:var(--muted);font-size:.94rem}
-.about p{margin:0 0 1rem;max-width:60ch}
-dl{margin:1.5rem 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem 1.5rem;font-size:.94rem}
-@media (min-width:640px){dl{grid-template-columns:9.5rem minmax(0,1fr)}}
-dt{font-weight:600;padding-top:.6rem;color:var(--acc-ink)}
-dd{margin:0;color:var(--muted);padding-top:.6rem}
-footer{margin-top:5rem;background:var(--band);padding:2.5rem 0 3rem}
-footer p{margin:.2rem 0 1rem;color:var(--muted);font-size:.94rem}
+.rows li{padding:1.3rem 0}
+@media (min-width:700px){.rows li{grid-template-columns:15rem minmax(0,1fr) 6.5rem;align-items:baseline}}
+.rows .st{font:400 1.4rem/1.2 var(--serif)}
+.rows .ro{display:block;font-size:.85rem;color:var(--muted);margin-top:.2rem}
+.rows .de{font-size:.95rem}
+.rows .yr{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (min-width:700px){.rows .yr{text-align:right}}
+.ab{display:grid;gap:2rem}
+@media (min-width:900px){.ab{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:4rem;align-items:start}}
+.about p{margin:0 0 1.1rem;max-width:60ch;font-size:1.06rem}
+.about dl{margin:0;padding:1.3rem 1.4rem;background:var(--band);border-radius:4px;display:grid;gap:1rem;font-size:.93rem}
+.about dt{font:600 .74rem/1.2 var(--sans);color:var(--acc-ink);letter-spacing:.02em}
+.about dd{margin:.25rem 0 0;line-height:1.5}
+footer{margin-top:clamp(4rem,8vw,6rem);background:var(--accent);color:#fff;padding:clamp(2.5rem,6vw,4rem) 0 2rem}
+footer h2{color:#fff}
+footer p{margin:.2rem 0 1rem;color:rgba(255,255,255,.75);font-size:.95rem}
+footer a{color:#fff;text-decoration-color:rgba(255,255,255,.5)}
+footer :focus-visible{outline-color:#fff}
+footer .big{display:inline-block;font:400 clamp(1.7rem,4vw,2.6rem)/1.15 var(--serif);margin:.6rem 0 1.4rem;overflow-wrap:anywhere}
 footer .links a{display:inline-block;padding:.5rem .1rem}
+footer .copy{margin:3rem 0 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.2);font-size:.82rem;color:rgba(255,255,255,.6)}
 </style>
   <section class="s" id="broadcast">
     <h2 data-i="navTv"></h2>
@@ -178,12 +212,14 @@ footer .links a{display:inline-block;padding:.5rem .1rem}
 
   <section class="s about" id="about">
     <h2 data-i="navAbout"></h2>
-    <p data-i="bio1"></p><p data-i="bio2"></p>
-    <dl>
-      <dt data-i="edu"></dt><dd><span data-i="msc"></span><br><span data-i="nctj"></span><br><span data-i="ba"></span></dd>
-      <dt data-i="langs"></dt><dd data-i="langList"></dd>
-      <dt data-i="skills"></dt><dd data-i="skillList"></dd>
-    </dl>
+    <div class="ab">
+      <div><p data-i="bio1"></p><p data-i="bio2"></p></div>
+      <dl>
+        <div><dt data-i="edu"></dt><dd><span data-i="msc"></span><br><span data-i="nctj"></span><br><span data-i="ba"></span></dd></div>
+        <div><dt data-i="langs"></dt><dd data-i="langList"></dd></div>
+        <div><dt data-i="skills"></dt><dd data-i="skillList"></dd></div>
+      </dl>
+    </div>
   </section>
 </main>
 
@@ -191,12 +227,13 @@ footer .links a{display:inline-block;padding:.5rem .1rem}
   <div class="wrap">
     <h2 data-i="navContact"></h2>
     <p data-i="contactNote"></p>
+    <a class="mail big" href="#"></a>
     <div class="links">
-      <a class="mail" href="#"></a>
       <a class="li" href="#">LinkedIn</a>
       <a class="xx" href="#">X</a>
       <a href="#" data-cv data-i="viewCv"></a>
     </div>
+    <p class="copy" data-i="copy"></p>
   </div>
 </footer>
 
@@ -257,7 +294,11 @@ function render() {
       <h3><a href="${link}">${esc(st["title_" + lang])}</a></h3><p class="sum">${esc(st["summary_" + lang])}</p>${i === 0 ? `<span class="read">${esc(L.read)}</span>` : ""}</div></li>`;
   }).join("");
   $("#empty").hidden = D.stories.some(st => beat === "all" || (st.beats || []).includes(beat));
-  $("#tv").innerHTML = D.broadcast.map(b => `<li><b>${esc(b.station)}</b><span>${esc(b[lang])}</span></li>`).join("");
+  $("#tv").innerHTML = D.broadcast.map(b => {
+    const m = String(b[lang]).match(/^(.*?),\s*(\d{4}(?:\s*[–-]\s*\d{4})?)\.\s*(.*)$/);
+    const [ro, yr, de] = m ? [m[1], m[2], m[3]] : ["", "", b[lang]];
+    return `<li><div><span class="st">${esc(b.station)}</span>${ro ? `<span class="ro">${esc(ro)}</span>` : ""}</div><span class="de">${esc(de)}</span><span class="yr">${esc(yr)}</span></li>`;
+  }).join("");
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
   const C = D.cv[lang];
   $("#cvDoc").innerHTML = `<h1 id="cvName">Giovana Kury</h1><p class="c">London · ${esc(D.email)} · ${esc(D.phone)} · ${esc((D.linkedin || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</p>
